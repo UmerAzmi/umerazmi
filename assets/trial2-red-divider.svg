@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 18" width="800" height="18" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7f1d1d" stop-opacity="0">
+        <animate attributeName="stop-color" values="#7f1d1d;#b03838;#991b1b;#7f1d1d" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="35%" stop-color="#991b1b" stop-opacity="0.92">
+        <animate attributeName="stop-color" values="#991b1b;#dc2626;#7f1d1d;#991b1b" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="65%" stop-color="#dc2626" stop-opacity="0.92">
+        <animate attributeName="stop-color" values="#dc2626;#7f1d1d;#b03838;#dc2626" dur="7s" repeatCount="indefinite" />
+      </stop>
+      <stop offset="100%" stop-color="#7f1d1d" stop-opacity="0">
+        <animate attributeName="stop-color" values="#7f1d1d;#991b1b;#dc2626;#7f1d1d" dur="7s" repeatCount="indefinite" />
+      </stop>
+    </linearGradient>
+  </defs>
+  <rect x="60" y="8" width="680" height="2" rx="1" fill="url(#grad)" />
+</svg>

@@ -46,10 +46,10 @@
 
 ### `// selected_builds`
 
-- **`FieldSpot Automator`** — Python + Playwright &amp; Chrome/Edge MV3 extension automating 200+ SurveyJS fields in under 1 min ([Portfolio](https://umerazmi.github.io/))
-- **[`UA Music`](https://umerazmi.github.io/ua-music/)** — Zero-cost streaming web app backed by Cloudflare R2 with AES-256-GCM encrypted vault
-- **[`Fair Care Pharmacy`](https://fair-care-website.vercel.app/)** — Responsive pharmacy storefront with stock search, WhatsApp inquiry &amp; Google Maps
-- **[`BookHub`](https://bookhu3.streamlit.app/)** — Content-based book recommendation engine built with Python, Streamlit &amp; NLP
+- **`FieldSpot Automator`** - Python + Playwright &amp; Chrome/Edge MV3 extension automating 200+ SurveyJS fields in under 1 min ([Portfolio](https://umerazmi.github.io/))
+- **[`UA Music`](https://umerazmi.github.io/ua-music/)** - Zero-cost streaming web app backed by Cloudflare R2 with AES-256-GCM encrypted vault
+- **[`Fair Care Pharmacy`](https://fair-care-website.vercel.app/)** - Responsive pharmacy storefront with stock search, WhatsApp inquiry &amp; Google Maps
+- **[`BookHub`](https://bookhu3.streamlit.app/)** - Content-based book recommendation engine built with Python, Streamlit &amp; NLP
 
 <p align="center">
   <img src="../assets/trial1-divider.svg" width="100%" alt="" />

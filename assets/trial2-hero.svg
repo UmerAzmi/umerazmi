@@ -58,8 +58,8 @@
       <text x="28" y="59" fill="#e0e7ff" font-family="'JetBrains Mono','Cascadia Code',ui-monospace,monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">MUMBAI · INDIA</text>
 
       <text x="0" y="122" fill="#f8fafc" font-family="'Syne','Segoe UI','Inter',system-ui,sans-serif" font-size="52" font-weight="800" letter-spacing="-1.5">Umer Azmi</text>
-      <text x="0" y="156" fill="url(#accentText)" font-family="'Segoe UI','Inter',system-ui,sans-serif" font-size="18" font-weight="600">Software Developer · Automation · Web Apps</text>
-      <text x="0" y="184" fill="#94a3b8" font-family="'JetBrains Mono','Cascadia Code',ui-monospace,monospace" font-size="12">Python  •  JavaScript  •  SQL  •  Playwright</text>
+      <text x="0" y="156" fill="url(#accentText)" font-family="'Segoe UI','Inter',system-ui,sans-serif" font-size="18" font-weight="600">Software Engineer · Python · Automation</text>
+      <text x="0" y="184" fill="#94a3b8" font-family="'JetBrains Mono','Cascadia Code',ui-monospace,monospace" font-size="12">Python  •  Automation  •  JavaScript  •  SQL</text>
     </g>
 
     <!-- Asymmetric Right Animated Orbital Rings -->

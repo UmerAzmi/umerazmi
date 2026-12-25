@@ -1,32 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 110" width="860" height="110" role="img" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 100" width="860" height="100" role="img" aria-hidden="true">
   <defs>
     <clipPath id="clip">
-      <rect x="0" y="0" width="860" height="110" rx="16" />
+      <rect x="0" y="0" width="860" height="100" rx="16" />
     </clipPath>
     <linearGradient id="waveBack" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#070709" />
-      <stop offset="50%" stop-color="#591414" />
-      <stop offset="100%" stop-color="#a82a2a" />
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="50%" stop-color="#5c0d0d" />
+      <stop offset="100%" stop-color="#991b1b" />
     </linearGradient>
     <linearGradient id="waveFront" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#b03838" stop-opacity="0.72" />
-      <stop offset="55%" stop-color="#6e1818" stop-opacity="0.88" />
-      <stop offset="100%" stop-color="#140606" stop-opacity="0.96" />
+      <stop offset="0%" stop-color="#991b1b" />
+      <stop offset="55%" stop-color="#5c0d0d" />
+      <stop offset="100%" stop-color="#09090b" />
     </linearGradient>
   </defs>
   <g clip-path="url(#clip)">
-    <path fill="url(#waveBack)" opacity="0.58">
+    <path fill="url(#waveBack)">
       <animate attributeName="d" dur="9s" repeatCount="indefinite"
-        values="M0,48 C220,14 420,82 640,42 C740,24 810,48 860,38 L860,110 L0,110 Z;
-                M0,36 C210,76 430,12 650,54 C750,72 810,32 860,48 L860,110 L0,110 Z;
-                M0,48 C220,14 420,82 640,42 C740,24 810,48 860,38 L860,110 L0,110 Z" />
+        values="M0,42 C220,10 420,76 640,36 C740,20 810,42 860,34 L860,100 L0,100 Z;
+                M0,32 C210,70 430,8 650,48 C750,66 810,28 860,42 L860,100 L0,100 Z;
+                M0,42 C220,10 420,76 640,36 C740,20 810,42 860,34 L860,100 L0,100 Z" />
     </path>
     <path fill="url(#waveFront)">
       <animate attributeName="d" dur="7s" repeatCount="indefinite"
-        values="M0,62 C190,88 390,34 590,66 C710,85 800,52 860,64 L860,110 L0,110 Z;
-                M0,56 C220,30 430,86 630,52 C740,34 800,72 860,54 L860,110 L0,110 Z;
-                M0,62 C190,88 390,34 590,66 C710,85 800,52 860,64 L860,110 L0,110 Z" />
+        values="M0,56 C190,82 390,30 590,60 C710,78 800,46 860,58 L860,100 L0,100 Z;
+                M0,50 C220,26 430,80 630,46 C740,30 800,66 860,48 L860,100 L0,100 Z;
+                M0,56 C190,82 390,30 590,60 C710,78 800,46 860,58 L860,100 L0,100 Z" />
     </path>
-    <text x="430" y="92" text-anchor="middle" fill="rgba(244,244,242,0.76)" font-family="'JetBrains Mono','Cascadia Code',ui-monospace,monospace" font-size="11" letter-spacing="1.4">THANKS FOR VISITING · UMER AZMI</text>
+    <text x="430" y="84" text-anchor="middle" fill="rgba(244,244,245,0.85)" font-family="'JetBrains Mono','Cascadia Code',ui-monospace,monospace" font-size="11" letter-spacing="1.4">THANKS FOR VISITING · UMER AZMI</text>
   </g>
 </svg>

@@ -3,16 +3,18 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=16&duration=3200&pause=900&color=f97316&center=true&vCenter=true&width=600&height=28&lines=Automating+200%2B+field+workflows+with+Python+%26+Playwright;Shipping+clean%2C+fast%2C+modern+web+applications;Turning+repetitive+tasks+into+1-minute+scripts" alt="Highlights" />
+  <a href="https://umerazmi.github.io/" target="_blank">
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=dc2626&center=true&vCenter=true&width=520&height=34&lines=Python+%26+Automation;JavaScript+%26+Web+Apps;SQL+%26+Data+Tools;Software+Engineer" alt="Typing animation" />
+  </a>
 </p>
 
 <p align="center">
-  IT Engineer focused on <b>Python, Automation, JavaScript, and SQL</b> — building practical tools, browser extensions, and sleek web apps that save real time.
+  I'm a <b>Software Engineer</b> focused on <b>Python, Automation, JavaScript, and SQL</b> - building modern web applications, browser automation tools, and practical software solutions.
 </p>
 
 <p align="center">
   <a href="https://umerazmi.github.io/" target="_blank">
-    <img src="https://img.shields.io/badge/Explore_Portfolio-umerazmi.github.io-150c0e?style=for-the-badge&labelColor=dc2626&logo=googlechrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Explore_Portfolio-umerazmi.github.io-0a090d?style=for-the-badge&labelColor=b91c1c&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
 </p>
 
@@ -50,16 +52,16 @@
 ### ✦ &nbsp; Featured Projects &nbsp; ✦
 
 <a href="https://umerazmi.github.io/" target="_blank">
-  <img src="https://img.shields.io/badge/FieldSpot_Automator-Playwright_·_MV3-1b0c10?style=for-the-badge&labelColor=dc2626" alt="FieldSpot Automator" />
+  <img src="https://img.shields.io/badge/FieldSpot_Automator-Playwright_·_MV3-0a090d?style=for-the-badge&labelColor=b91c1c" alt="FieldSpot Automator" />
 </a>&nbsp;
 <a href="https://umerazmi.github.io/ua-music/" target="_blank">
-  <img src="https://img.shields.io/badge/UA_Music-Encrypted_Cloudflare_R2-1b0c10?style=for-the-badge&labelColor=ea580c" alt="UA Music" />
+  <img src="https://img.shields.io/badge/UA_Music-Encrypted_Cloudflare_R2-0a090d?style=for-the-badge&labelColor=0e7490" alt="UA Music" />
 </a>&nbsp;
 <a href="https://fair-care-website.vercel.app/" target="_blank">
-  <img src="https://img.shields.io/badge/Fair_Care_Pharmacy-Live_Client_Site-1b0c10?style=for-the-badge&labelColor=d97706" alt="Fair Care Pharmacy" />
+  <img src="https://img.shields.io/badge/Fair_Care_Pharmacy-Live_Client_Site-0a090d?style=for-the-badge&labelColor=dc2626" alt="Fair Care Pharmacy" />
 </a>&nbsp;
 <a href="https://bookhu3.streamlit.app/" target="_blank">
-  <img src="https://img.shields.io/badge/BookHub-NLP_Recommender-1b0c10?style=for-the-badge&labelColor=b91c1c" alt="BookHub" />
+  <img src="https://img.shields.io/badge/BookHub-NLP_Recommender-0a090d?style=for-the-badge&labelColor=0f766e" alt="BookHub" />
 </a>
 
 </div>
@@ -73,22 +75,22 @@
 ### ✦ &nbsp; Connect &nbsp; ✦
 
 <a href="mailto:umer.azmi0@gmail.com">
-  <img src="https://img.shields.io/badge/Email-dc2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-b91c1c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>&nbsp;
 <a href="https://www.linkedin.com/in/umer-azmi-1181351a1/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-ea580c?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgdmlld0JveD0iMCAwIDIwIDIwIj48cGF0aCBmaWxsPSIjZmZmZmZmIiBkPSJNMTcuMDQgMTcuMDQzaC0yLjk2MnYtNC42NGMwLTEuMTA3LS4wMjMtMi41MzEtMS41NDQtMi41MzFjLTEuNTQ0IDAtMS43OCAxLjIwNC0xLjc4IDIuNDQ5djQuNzIySDcuNzkzVjcuNWgyLjg0NHYxLjNoLjAzOWMuMzk3LS43NSAxLjM2NC0xLjU0IDIuODA4LTEuNTRjMy4wMDEgMCAzLjU1NiAxLjk3NCAzLjU1NiA0LjU0NXY1LjIzOFpNNC40NDcgNi4xOTRjLS45NTQgMC0xLjcyLS43NzEtMS43Mi0xLjcycy43NjctMS43MiAxLjcyLTEuNzJhMS43MiAxLjcyIDAgMCAxIDAgMy40NFptMS40ODQgMTAuODVoLTIuOTdWNy41aDIuOTd2OS41NDNaTTE4LjUyMSAwSDEuNDc2Qy42NiAwIDAgLjY0NSAwIDEuNDR2MTcuMTJDMCAxOS4zNTUuNjYgMjAgMS40NzYgMjBoMTcuMDQyYy44MTUgMCAxLjQ4Mi0uNjQ0IDEuNDgyLTEuNDRWMS40NEMyMCAuNjQ2IDE5LjMzMyAwIDE4LjUxOCAwaC4wMDNaIi8+PC9zdmc+&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-0e7490?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0OCIgaGVpZ2h0PSI0OCIgdmlld0JveD0iMCAwIDIwIDIwIj48cGF0aCBmaWxsPSIjZmZmZmZmIiBkPSJNMTcuMDQgMTcuMDQzaC0yLjk2MnYtNC42NGMwLTEuMTA3LS4wMjMtMi41MzEtMS41NDQtMi41MzFjLTEuNTQ0IDAtMS43OCAxLjIwNC0xLjc4IDIuNDQ5djQuNzIySDcuNzkzVjcuNWgyLjg0NHYxLjNoLjAzOWMuMzk3LS43NSAxLjM2NC0xLjU0IDIuODA4LTEuNTRjMy4wMDEgMCAzLjU1NiAxLjk3NCAzLjU1NiA0LjU0NXY1LjIzOFpNNC40NDcgNi4xOTRjLS45NTQgMC0xLjcyLS43NzEtMS43Mi0xLjcycy43NjctMS43MiAxLjcyLTEuNzJhMS43MiAxLjcyIDAgMCAxIDAgMy40NFptMS40ODQgMTAuODVoLTIuOTdWNy41aDIuOTd2OS41NDNaTTE4LjUyMSAwSDEuNDc2Qy42NiAwIDAgLjY0NSAwIDEuNDR2MTcuMTJDMCAxOS4zNTUuNjYgMjAgMS40NzYgMjBoMTcuMDQyYy44MTUgMCAxLjQ4Mi0uNjQ0IDEuNDgyLTEuNDRWMS40NEMyMCAuNjQ2IDE5LjMzMyAwIDE4LjUxOCAwaC4wMDNaIi8+PC9zdmc+&logoColor=white" alt="LinkedIn" />
 </a>&nbsp;
 <a href="https://github.com/UmerAzmi" target="_blank">
-  <img src="https://img.shields.io/badge/GitHub-1b0c10?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-0a090d?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>&nbsp;
 <a href="https://t.me/UmerAzmi" target="_blank">
-  <img src="https://img.shields.io/badge/Telegram-b91c1c?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  <img src="https://img.shields.io/badge/Telegram-0f766e?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
 </a>&nbsp;
 <a href="https://www.instagram.com/umer.azmi" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-ea580c?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <img src="https://img.shields.io/badge/Instagram-dc2626?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>&nbsp;
 <a href="https://umerazmi.github.io/" target="_blank">
-  <img src="https://img.shields.io/badge/Portfolio-d97706?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" />
+  <img src="https://img.shields.io/badge/Portfolio-0e7490?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio" />
 </a>
 
 </div>

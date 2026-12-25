@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 230" width="860" height="230" role="img" aria-label="Umer Azmi Orbital Hero">
+  <defs>
+    <clipPath id="card">
+      <rect x="2" y="2" width="856" height="226" rx="22" />
+    </clipPath>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f0e1a" />
+      <stop offset="50%" stop-color="#17142b" />
+      <stop offset="100%" stop-color="#0e111f" />
+    </linearGradient>
+    <radialGradient id="meshA" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#0f0e1a" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="meshB" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.26" />
+      <stop offset="100%" stop-color="#0f0e1a" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="meshC" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#0f0e1a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accentText" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#818cf8" />
+      <stop offset="50%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#fbbf24" />
+    </linearGradient>
+    <linearGradient id="ringStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="55%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <filter id="blur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="20" />
+    </filter>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="860" height="230" fill="url(#bgGrad)" />
+
+    <!-- Animated aurora mesh -->
+    <circle cx="180" cy="40" r="180" fill="url(#meshA)" filter="url(#blur)">
+      <animate attributeName="cx" values="180;280;180" dur="12s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="660" cy="115" r="170" fill="url(#meshB)" filter="url(#blur)">
+      <animate attributeName="cy" values="80;150;80" dur="10s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="760" cy="195" r="120" fill="url(#meshC)" filter="url(#blur)">
+      <animate attributeName="cx" values="760;640;760" dur="14s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Asymmetric Left Editorial Content -->
+    <g transform="translate(56, 0)">
+      <rect x="0" y="42" width="174" height="26" rx="13" fill="rgba(99,102,241,0.16)" stroke="rgba(129,140,248,0.45)" stroke-width="1" />
+      <circle cx="16" cy="55" r="3.5" fill="#fbbf24">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
+      </circle>
+      <text x="28" y="59" fill="#e0e7ff" font-family="'JetBrains Mono','Cascadia Code',ui-monospace,monospace" font-size="10.5" font-weight="600" letter-spacing="1.2">MUMBAI · INDIA</text>
+
+      <text x="0" y="122" fill="#f8fafc" font-family="'Syne','Segoe UI','Inter',system-ui,sans-serif" font-size="52" font-weight="800" letter-spacing="-1.5">Umer Azmi</text>
+      <text x="0" y="156" fill="url(#accentText)" font-family="'Segoe UI','Inter',system-ui,sans-serif" font-size="18" font-weight="600">Software Developer · Automation · Web Apps</text>
+      <text x="0" y="184" fill="#94a3b8" font-family="'JetBrains Mono','Cascadia Code',ui-monospace,monospace" font-size="12">Python  •  JavaScript  •  SQL  •  Playwright</text>
+    </g>
+
+    <!-- Asymmetric Right Animated Orbital Rings -->
+    <g transform="translate(690, 115)">
+      <circle r="86" fill="none" stroke="rgba(129,140,248,0.22)" stroke-width="1" stroke-dasharray="6 8">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="28s" repeatCount="indefinite" />
+      </circle>
+      <circle r="60" fill="none" stroke="rgba(192,132,252,0.34)" stroke-width="1.2" stroke-dasharray="28 14">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="18s" repeatCount="indefinite" />
+      </circle>
+      <circle r="34" fill="none" stroke="url(#ringStroke)" stroke-width="1.8" />
+
+      <!-- Orbiting nodes -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite" />
+        <circle cx="86" cy="0" r="6" fill="#6366f1" />
+        <circle cx="86" cy="0" r="10" fill="#6366f1" opacity="0.25" />
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="120" to="-240" dur="7s" repeatCount="indefinite" />
+        <circle cx="60" cy="0" r="5" fill="#c084fc" />
+        <circle cx="60" cy="0" r="9" fill="#c084fc" opacity="0.25" />
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="240" to="600" dur="5.5s" repeatCount="indefinite" />
+        <circle cx="34" cy="0" r="4" fill="#fbbf24" />
+      </g>
+
+      <!-- Pulsing monogram core -->
+      <circle r="18" fill="#1e1b4b" stroke="url(#ringStroke)" stroke-width="1.5">
+        <animate attributeName="r" values="17;19.5;17" dur="3.2s" repeatCount="indefinite" />
+      </circle>
+      <text x="0" y="5" text-anchor="middle" fill="#f8fafc" font-family="'Syne','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="800">UA</text>
+    </g>
+  </g>
+
+  <rect x="2" y="2" width="856" height="226" rx="22" fill="none" stroke="rgba(129,140,248,0.34)" stroke-width="1.2" />
+</svg>

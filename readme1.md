@@ -8,12 +8,12 @@
 
 <p align="center">
   <a href="https://umerazmi.github.io/" target="_blank">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=b03838&center=true&vCenter=true&width=520&height=34&lines=Software+Developer;Python+%26+Automation;JavaScript+Developer;Front-End+%26+Web+Apps" alt="Typing animation" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=900&color=b03838&center=true&vCenter=true&width=520&height=34&lines=Software+Engineer;Python+%26+Automation;JavaScript+%26+SQL;Web+Apps+%26+Tools" alt="Typing animation" />
   </a>
 </p>
 
 <p align="center">
-  I'm an Information Technology graduate skilled in <b>Python, JavaScript, SQL, and Automation</b> - with a focus on developing modern web applications and practical software solutions.
+  I'm a <b>Software Engineer</b> focused on <b>Python, Automation, JavaScript, and SQL</b> - building modern web applications, browser automation tools, and practical software solutions.
 </p>
 
 <p align="center">

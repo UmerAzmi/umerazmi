@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Role-IT_Project_Coordinator_@_Bureau_Veritas-1e1b4b?style=for-the-badge&labelColor=4f46e5" alt="Role" />&nbsp;
-  <img src="https://img.shields.io/badge/Focus-Web_Apps_%26_Automation-1e1b4b?style=for-the-badge&labelColor=7c3aed" alt="Focus" />&nbsp;
+  <img src="https://img.shields.io/badge/Role-Software_Engineer-1e1b4b?style=for-the-badge&labelColor=4f46e5" alt="Role" />&nbsp;
+  <img src="https://img.shields.io/badge/Focus-Python_%26_Automation-1e1b4b?style=for-the-badge&labelColor=7c3aed" alt="Focus" />&nbsp;
   <a href="https://umerazmi.github.io/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-umerazmi.github.io-1e1b4b?style=for-the-badge&labelColor=d97706" alt="Portfolio" />
   </a>

@@ -1,118 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-label="Umer Azmi">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 215" width="860" height="215" role="img" aria-label="Umer Azmi">
   <defs>
     <clipPath id="frame">
-      <rect x="2" y="2" width="856" height="216" rx="20" />
+      <rect x="2" y="2" width="856" height="211" rx="20" />
     </clipPath>
 
+    <!-- Same crisp dark obsidian + deep crimson hero even on GitHub Light Mode so ZERO pink blush ever appears -->
     <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(22,20,20,0.05)" stroke-width="1" />
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1" />
     </pattern>
 
     <radialGradient id="gridMask" cx="50%" cy="48%" r="55%">
-      <stop offset="0%" stop-color="#000000" stop-opacity="1" />
-      <stop offset="65%" stop-color="#000000" stop-opacity="0.45" />
-      <stop offset="100%" stop-color="#000000" stop-opacity="0" />
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="1" />
+      <stop offset="65%" stop-color="#ffffff" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
     </radialGradient>
     <mask id="fadeGrid">
-      <rect width="860" height="220" fill="url(#gridMask)" />
+      <rect width="860" height="215" fill="url(#gridMask)" />
     </mask>
 
     <radialGradient id="auroraA" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#9e2828" stop-opacity="0.16" />
-      <stop offset="60%" stop-color="#b03838" stop-opacity="0.05" />
-      <stop offset="100%" stop-color="#faf8f5" stop-opacity="0" />
+      <stop offset="0%" stop-color="#991b1b" stop-opacity="0.42" />
+      <stop offset="55%" stop-color="#5c0d0d" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
     </radialGradient>
     <radialGradient id="auroraB" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#8a1f1f" stop-opacity="0.12" />
-      <stop offset="60%" stop-color="#9e2828" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#faf8f5" stop-opacity="0" />
+      <stop offset="0%" stop-color="#7f1d1d" stop-opacity="0.34" />
+      <stop offset="60%" stop-color="#450a0a" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
     </radialGradient>
 
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#faf8f5" />
-      <stop offset="50%" stop-color="#f3efe9" />
-      <stop offset="100%" stop-color="#faf8f5" />
+      <stop offset="0%" stop-color="#09090b" />
+      <stop offset="50%" stop-color="#111114" />
+      <stop offset="100%" stop-color="#09090b" />
     </linearGradient>
 
     <linearGradient id="titleShimmer" x1="-100%" y1="0%" x2="200%" y2="0%">
-      <stop offset="0%" stop-color="#161414" />
-      <stop offset="38%" stop-color="#161414" />
-      <stop offset="50%" stop-color="#a82a2a" />
-      <stop offset="62%" stop-color="#161414" />
-      <stop offset="100%" stop-color="#161414" />
+      <stop offset="0%" stop-color="#f4f4f5" />
+      <stop offset="40%" stop-color="#f4f4f5" />
+      <stop offset="50%" stop-color="#dc2626" />
+      <stop offset="60%" stop-color="#f4f4f5" />
+      <stop offset="100%" stop-color="#f4f4f5" />
       <animate attributeName="x1" values="-100%;100%" dur="5.5s" repeatCount="indefinite" />
       <animate attributeName="x2" values="0%;200%" dur="5.5s" repeatCount="indefinite" />
     </linearGradient>
 
+    <linearGradient id="waveBack" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3b0a0a" />
+      <stop offset="50%" stop-color="#7f1d1d" />
+      <stop offset="100%" stop-color="#3b0a0a" />
+    </linearGradient>
+    <linearGradient id="waveFront" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7f1d1d" />
+      <stop offset="50%" stop-color="#b03838" />
+      <stop offset="100%" stop-color="#691515" />
+    </linearGradient>
+
     <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#992d2d" stop-opacity="0.25" />
-      <stop offset="50%" stop-color="#b03838" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#992d2d" stop-opacity="0.25" />
+      <stop offset="0%" stop-color="#7f1d1d" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#dc2626" stop-opacity="1" />
+      <stop offset="100%" stop-color="#7f1d1d" stop-opacity="0.35" />
     </linearGradient>
 
     <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="16" />
+      <feGaussianBlur stdDeviation="18" />
+    </filter>
+    <filter id="dotGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur stdDeviation="2.5" result="b" />
+      <feMerge>
+        <feMergeNode in="b" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
     </filter>
   </defs>
 
   <g clip-path="url(#frame)">
-    <rect width="860" height="220" fill="url(#bg)" />
-    <rect width="860" height="220" fill="url(#grid)" mask="url(#fadeGrid)" />
+    <rect width="860" height="215" fill="url(#bg)" />
+    <rect width="860" height="215" fill="url(#grid)" mask="url(#fadeGrid)" />
 
-    <ellipse cx="260" cy="40" rx="280" ry="130" fill="url(#auroraA)" filter="url(#softGlow)">
+    <ellipse cx="260" cy="40" rx="280" ry="125" fill="url(#auroraA)" filter="url(#softGlow)">
       <animate attributeName="cx" values="260;580;260" dur="14s" repeatCount="indefinite" />
       <animate attributeName="cy" values="40;110;40" dur="11s" repeatCount="indefinite" />
     </ellipse>
-    <ellipse cx="640" cy="180" rx="250" ry="120" fill="url(#auroraB)" filter="url(#softGlow)">
+    <ellipse cx="640" cy="175" rx="250" ry="115" fill="url(#auroraB)" filter="url(#softGlow)">
       <animate attributeName="cx" values="640;280;640" dur="16s" repeatCount="indefinite" />
-      <animate attributeName="cy" values="180;90;180" dur="12s" repeatCount="indefinite" />
+      <animate attributeName="cy" values="175;90;175" dur="12s" repeatCount="indefinite" />
     </ellipse>
 
-    <circle cx="140" cy="190" r="1.6" fill="#9e2828" opacity="0.35">
-      <animate attributeName="cy" values="200;40" dur="9s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0;0.55;0" dur="9s" repeatCount="indefinite" />
+    <circle cx="140" cy="185" r="1.6" fill="#dc2626" opacity="0.55">
+      <animate attributeName="cy" values="195;35" dur="9s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.8;0" dur="9s" repeatCount="indefinite" />
     </circle>
-    <circle cx="560" cy="200" r="1.8" fill="#9e2828" opacity="0.35">
-      <animate attributeName="cy" values="210;30" dur="10s" begin="3s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0;0.5;0" dur="10s" begin="3s" repeatCount="indefinite" />
+    <circle cx="310" cy="200" r="1.3" fill="#e4e4e7" opacity="0.35">
+      <animate attributeName="cy" values="205;25" dur="11s" begin="1.5s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.45;0" dur="11s" begin="1.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="560" cy="195" r="1.8" fill="#b91c1c" opacity="0.55">
+      <animate attributeName="cy" values="205;30" dur="10s" begin="3s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.7;0" dur="10s" begin="3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="725" cy="190" r="1.3" fill="#e4e4e7" opacity="0.4">
+      <animate attributeName="cy" values="200;35" dur="12s" begin="0.8s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0;0.5;0" dur="12s" begin="0.8s" repeatCount="indefinite" />
     </circle>
 
-    <g transform="translate(430, 56)">
-      <rect x="-86" y="-13" width="172" height="26" rx="13" fill="rgba(158,40,40,0.09)" stroke="rgba(158,40,40,0.34)" stroke-width="1" />
-      <circle cx="-64" cy="0" r="3.5" fill="#a82a2a">
+    <g transform="translate(430, 52)">
+      <rect x="-86" y="-13" width="172" height="26" rx="13" fill="rgba(255,255,255,0.05)" stroke="rgba(185,28,28,0.65)" stroke-width="1" />
+      <circle cx="-64" cy="0" r="3.5" fill="#dc2626" filter="url(#dotGlow)">
         <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite" />
       </circle>
-      <circle cx="-64" cy="0" r="3.5" fill="none" stroke="#a82a2a" stroke-width="1">
+      <circle cx="-64" cy="0" r="3.5" fill="none" stroke="#dc2626" stroke-width="1">
         <animate attributeName="r" values="3.5;9" dur="2.2s" repeatCount="indefinite" />
-        <animate attributeName="opacity" values="0.65;0" dur="2.2s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0.8;0" dur="2.2s" repeatCount="indefinite" />
       </circle>
-      <text x="8" y="4" text-anchor="middle" fill="#44403c" font-family="'JetBrains Mono','Cascadia Code',ui-monospace,monospace" font-size="11" font-weight="600" letter-spacing="1.6">MUMBAI · INDIA</text>
+      <text x="8" y="4" text-anchor="middle" fill="#e4e4e7" font-family="'JetBrains Mono','Cascadia Code',ui-monospace,monospace" font-size="11" font-weight="600" letter-spacing="1.6">MUMBAI · INDIA</text>
     </g>
 
-    <text x="430" y="132" text-anchor="middle" fill="url(#titleShimmer)" font-family="'Syne','Segoe UI','Inter',system-ui,sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5">Umer Azmi</text>
+    <text x="430" y="128" text-anchor="middle" fill="url(#titleShimmer)" font-family="'Syne','Segoe UI','Inter',system-ui,sans-serif" font-size="60" font-weight="800" letter-spacing="-1.5">Umer Azmi</text>
 
-    <line x1="430" y1="154" x2="430" y2="154" stroke="#a82a2a" stroke-width="2.5" stroke-linecap="round">
+    <line x1="430" y1="150" x2="430" y2="150" stroke="#b91c1c" stroke-width="2.5" stroke-linecap="round">
       <animate attributeName="x1" values="410;330;355;330;410" dur="6s" repeatCount="indefinite" />
       <animate attributeName="x2" values="450;530;505;530;450" dur="6s" repeatCount="indefinite" />
-      <animate attributeName="opacity" values="0.5;1;0.75;1;0.5" dur="6s" repeatCount="indefinite" />
+      <animate attributeName="opacity" values="0.65;1;0.85;1;0.65" dur="6s" repeatCount="indefinite" />
     </line>
 
-    <path fill="rgba(158,40,40,0.12)">
+    <path fill="url(#waveBack)" opacity="0.82">
       <animate attributeName="d" dur="8s" repeatCount="indefinite"
-        values="M0,192 C210,168 380,214 600,190 C730,176 800,188 860,182 L860,220 L0,220 Z;
-                M0,186 C200,212 400,168 620,194 C740,208 810,180 860,192 L860,220 L0,220 Z;
-                M0,192 C210,168 380,214 600,190 C730,176 800,188 860,182 L860,220 L0,220 Z" />
+        values="M0,187 C210,165 380,208 600,186 C730,173 800,184 860,178 L860,215 L0,215 Z;
+                M0,182 C200,206 400,165 620,189 C740,203 810,176 860,187 L860,215 L0,215 Z;
+                M0,187 C210,165 380,208 600,186 C730,173 800,184 860,178 L860,215 L0,215 Z" />
     </path>
-    <path fill="rgba(158,40,40,0.22)">
+    <path fill="url(#waveFront)">
       <animate attributeName="d" dur="6.5s" repeatCount="indefinite"
-        values="M0,202 C180,216 390,184 580,202 C720,215 800,196 860,204 L860,220 L0,220 Z;
-                M0,198 C220,184 420,214 610,198 C740,187 800,208 860,198 L860,220 L0,220 Z;
-                M0,202 C180,216 390,184 580,202 C720,215 800,196 860,204 L860,220 L0,220 Z" />
+        values="M0,197 C180,211 390,180 580,197 C720,210 800,192 860,199 L860,215 L0,215 Z;
+                M0,193 C220,180 420,209 610,193 C740,182 800,203 860,193 L860,215 L0,215 Z;
+                M0,197 C180,211 390,180 580,197 C720,210 800,192 860,199 L860,215 L0,215 Z" />
     </path>
   </g>
 
-  <rect x="2" y="2" width="856" height="216" rx="20" fill="none" stroke="rgba(22,20,20,0.10)" stroke-width="1" />
-  <rect x="2" y="2" width="856" height="216" rx="20" fill="none" stroke="url(#beam)" stroke-width="1.8" stroke-dasharray="220 1890" stroke-linecap="round">
-    <animate attributeName="stroke-dashoffset" from="0" to="-2110" dur="7s" repeatCount="indefinite" />
+  <rect x="2" y="2" width="856" height="211" rx="20" fill="none" stroke="rgba(24,24,27,0.22)" stroke-width="1" />
+  <rect x="2" y="2" width="856" height="211" rx="20" fill="none" stroke="url(#beam)" stroke-width="1.8" stroke-dasharray="220 1880" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" from="0" to="-2100" dur="7s" repeatCount="indefinite" />
   </rect>
 </svg>

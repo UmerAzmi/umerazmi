@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 22" width="800" height="22" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="pulse" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="1" />
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="40" y1="11" x2="760" y2="11" stroke="rgba(100,116,139,0.35)" stroke-width="1" stroke-dasharray="4 6" />
+  <rect x="40" y="10" width="140" height="2" rx="1" fill="url(#pulse)">
+    <animate attributeName="x" values="40;620;40" dur="4.2s" repeatCount="indefinite" />
+  </rect>
+  <text x="400" y="15" text-anchor="middle" fill="#10b981" font-family="'JetBrains Mono','Cascadia Code',ui-monospace,monospace" font-size="11" font-weight="700">
+    &lt;/&gt;
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite" />
+  </text>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 250" width="860" height="250" role="img" aria-label="Umer Azmi Terminal Hero">
+  <defs>
+    <clipPath id="win">
+      <rect x="2" y="2" width="856" height="246" rx="16" />
+    </clipPath>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070b12" />
+      <stop offset="55%" stop-color="#0c1420" />
+      <stop offset="100%" stop-color="#070b12" />
+    </linearGradient>
+    <linearGradient id="scan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0" />
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.11" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="glowCyan" cx="85%" cy="20%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#070b12" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="15%" cy="90%" r="50%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#070b12" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="type1"><rect x="44" y="64" width="0" height="28"><animate attributeName="width" values="0;260;260" keyTimes="0;0.14;1" dur="9s" repeatCount="indefinite" /></rect></clipPath>
+    <clipPath id="type2"><rect x="44" y="96" width="0" height="34"><animate attributeName="width" values="0;0;620;620" keyTimes="0;0.16;0.34;1" dur="9s" repeatCount="indefinite" /></rect></clipPath>
+    <clipPath id="type3"><rect x="44" y="136" width="0" height="26"><animate attributeName="width" values="0;0;300;300" keyTimes="0;0.38;0.50;1" dur="9s" repeatCount="indefinite" /></rect></clipPath>
+    <clipPath id="type4"><rect x="44" y="166" width="0" height="26"><animate attributeName="width" values="0;0;580;580" keyTimes="0;0.52;0.70;1" dur="9s" repeatCount="indefinite" /></rect></clipPath>
+    <clipPath id="type5"><rect x="44" y="198" width="0" height="26"><animate attributeName="width" values="0;0;420;420" keyTimes="0;0.72;0.84;1" dur="9s" repeatCount="indefinite" /></rect></clipPath>
+  </defs>
+
+  <g clip-path="url(#win)">
+    <rect width="860" height="250" fill="url(#bg)" />
+    <rect width="860" height="250" fill="url(#glowCyan)" />
+    <rect width="860" height="250" fill="url(#glowGreen)" />
+
+    <!-- Window title bar -->
+    <rect x="0" y="0" width="860" height="38" fill="#0f172a" />
+    <line x1="0" y1="38" x2="860" y2="38" stroke="rgba(34,211,238,0.18)" stroke-width="1" />
+    <circle cx="24" cy="19" r="5.5" fill="#ef4444" />
+    <circle cx="44" cy="19" r="5.5" fill="#f59e0b" />
+    <circle cx="64" cy="19" r="5.5" fill="#10b981" />
+    <text x="430" y="23" text-anchor="middle" fill="#64748b" font-family="'JetBrains Mono','Cascadia Code',ui-monospace,monospace" font-size="12" font-weight="600">umer@mumbai: ~/profile</text>
+
+    <!-- Live pill -->
+    <g transform="translate(768, 19)">
+      <circle cx="0" cy="0" r="3.5" fill="#34d399">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite" />
+      </circle>
+      <text x="10" y="4" fill="#34d399" font-family="'JetBrains Mono','Cascadia Code',ui-monospace,monospace" font-size="10" font-weight="700">ONLINE</text>
+    </g>
+
+    <!-- Animated CLI output -->
+    <g font-family="'JetBrains Mono','Cascadia Code',ui-monospace,monospace">
+      <g clip-path="url(#type1)">
+        <text x="44" y="84" font-size="14" fill="#34d399">➜</text>
+        <text x="64" y="84" font-size="14" fill="#22d3ee">~</text>
+        <text x="82" y="84" font-size="14" fill="#e2e8f0">whoami</text>
+      </g>
+      <g clip-path="url(#type2)">
+        <text x="44" y="122" font-size="28" font-weight="800" fill="#f8fafc">Umer Azmi</text>
+        <text x="235" y="122" font-size="15" font-weight="600" fill="#22d3ee">// Software Developer</text>
+      </g>
+      <g clip-path="url(#type3)">
+        <text x="44" y="156" font-size="14" fill="#34d399">➜</text>
+        <text x="64" y="156" font-size="14" fill="#22d3ee">~</text>
+        <text x="82" y="156" font-size="14" fill="#e2e8f0">cat stack.txt</text>
+      </g>
+      <g clip-path="url(#type4)">
+        <text x="44" y="186" font-size="14" fill="#94a3b8">Python  ·  JavaScript  ·  SQL  ·  Playwright  ·  Automation</text>
+      </g>
+      <g clip-path="url(#type5)">
+        <text x="44" y="216" font-size="14" fill="#34d399">➜</text>
+        <text x="64" y="216" font-size="14" fill="#22d3ee">~</text>
+        <text x="82" y="216" font-size="14" fill="#a7f3d0">Building fast, practical software in Mumbai</text>
+      </g>
+    </g>
+
+    <!-- Blinking terminal cursor -->
+    <rect x="442" y="203" width="8" height="16" fill="#22d3ee" rx="1">
+      <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Subtle vertical scanline sweep -->
+    <rect x="0" y="-60" width="860" height="54" fill="url(#scan)">
+      <animate attributeName="y" values="-60;280" dur="5.5s" repeatCount="indefinite" />
+    </rect>
+  </g>
+
+  <rect x="2" y="2" width="856" height="246" rx="16" fill="none" stroke="rgba(34,211,238,0.32)" stroke-width="1.2" />
+</svg>

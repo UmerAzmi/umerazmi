@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-    <img alt="Umer Azmi" src="./assets/hero-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-cream.svg" />
+    <img alt="Umer Azmi" src="./assets/hero-cream.svg" width="100%" />
   </picture>
 </p>
 
@@ -25,8 +25,8 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-cream.svg" />
+    <img alt="" src="./assets/divider-cream.svg" width="100%" />
   </picture>
 </p>
 
@@ -34,72 +34,33 @@
 
 ### ◆ &nbsp; SKILLS &amp; TOOLS &nbsp; ◆
 
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <sub><b>LANGUAGES</b></sub><br/>
-      <img src="https://skills.syvixor.com/api/icons?i=python,js,cpp,c,java,sql&perline=18" height="38" alt="Languages" />
-    </td>
-    <td align="center" width="50%">
-      <sub><b>PYTHON LIBRARIES</b></sub><br/>
-      <img src="https://skills.syvixor.com/api/icons?i=numpy,pandas,matplotlib,pil,opencv,streamlit&perline=18" height="38" alt="Python Libraries" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <sub><b>FRONTEND</b></sub><br/>
-      <img src="https://skills.syvixor.com/api/icons?i=html,css,tailwind,javascript,react&perline=18" height="38" alt="Frontend" />
-    </td>
-    <td align="center" width="50%">
-      <sub><b>DATA ANALYTICS</b></sub><br/>
-      <img src="https://skills.syvixor.com/api/icons?i=sql,excel,powerbi,tableau&perline=18" height="38" alt="Data Analytics" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <sub><b>BACKEND</b></sub><br/>
-      <img src="https://skillicons.dev/icons?i=flask,django,nodejs&perline=18" height="38" alt="Backend" />
-    </td>
-    <td align="center" width="50%">
-      <sub><b>DATABASE</b></sub><br/>
-      <img src="https://skills.syvixor.com/api/icons?perline=18&i=mysql,postgresql,mongodb" height="38" alt="Database" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <sub><b>OPERATING SYSTEMS</b></sub><br/>
-      <img src="https://skills.syvixor.com/api/icons?i=windows,android,linux,apple,ios&perline=18" height="38" alt="Operating Systems" />
-    </td>
-    <td align="center" width="50%">
-      <sub><b>IDEs</b></sub><br/>
-      <img src="https://skills.syvixor.com/api/icons?i=vscode,pycharm,anaconda,clion,intellijidea&perline=18" height="38" alt="IDEs" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <sub><b>ELECTRONICS &amp; IoT</b></sub><br/>
-      <img src="https://skills.syvixor.com/api/icons?i=arduino,raspberrypi&perline=18" height="38" alt="Electronics & IoT" />
-    </td>
-    <td align="center" width="50%">
-      <sub><b>VERSION CONTROL</b></sub><br/>
-      <img src="https://skills.syvixor.com/api/icons?i=git,github&perline=18" height="38" alt="Version Control" />
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <sub><b>AI &amp; GEN AI TOOLS</b></sub><br/>
-      <img src="https://skills.syvixor.com/api/icons?i=chatgpt,claudeai,gemini,deepseek,ollama,vercel,lovable,perplexity,antigravity&perline=18" height="38" alt="AI & Gen AI Tools" />
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <sub><b>LANGUAGES &amp; WEB</b></sub><br/>
+  <img src="https://skillicons.dev/icons?i=py,js,cpp,c,java,html,css,tailwind,react,flask,django,nodejs&perline=12" height="44" alt="Languages and Web" />
+</p>
+
+<p align="center">
+  <sub><b>DATABASES, HARDWARE &amp; DEV TOOLS</b></sub><br/>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,opencv,arduino,raspberrypi,git,github,vscode,pycharm,anaconda,clion,idea,vercel&perline=14" height="44" alt="Databases, Hardware and Dev Tools" />
+</p>
+
+<p align="center">
+  <sub><b>DATA ANALYTICS &amp; PYTHON LIBRARIES</b></sub><br/>
+  <img src="https://skills.syvixor.com/api/icons?i=sql,excel,powerbi,tableau,numpy,pandas,matplotlib,streamlit&perline=12" height="44" alt="Data Analytics and Python Libraries" />
+</p>
+
+<p align="center">
+  <sub><b>AI TOOLS &amp; PLATFORMS</b></sub><br/>
+  <img src="https://skills.syvixor.com/api/icons?i=chatgpt,claudeai,gemini,deepseek,ollama,lovable,perplexity,antigravity,windows,android,linux,apple,ios&perline=13" height="44" alt="AI Tools and Platforms" />
+</p>
 
 </div>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-cream.svg" />
+    <img alt="" src="./assets/divider-cream.svg" width="100%" />
   </picture>
 </p>
 
@@ -135,7 +96,7 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-    <img alt="" src="./assets/footer-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-cream.svg" />
+    <img alt="" src="./assets/footer-cream.svg" width="100%" />
   </picture>
 </p>

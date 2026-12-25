@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 88" width="860" height="88" role="img" aria-hidden="true">
+  <defs>
+    <clipPath id="c"><rect x="0" y="0" width="860" height="88" rx="14" /></clipPath>
+    <linearGradient id="wave" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="50%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="860" height="88" fill="#070b12" />
+    <path fill="none" stroke="url(#wave)" stroke-width="2" opacity="0.85">
+      <animate attributeName="d" dur="3.6s" repeatCount="indefinite"
+        values="M0,44 L160,44 L185,20 L210,68 L235,34 L255,44 L430,44 L455,14 L480,74 L505,30 L530,44 L690,44 L715,24 L740,62 L765,44 L860,44;
+                M0,44 L160,44 L185,32 L210,56 L235,38 L255,44 L430,44 L455,28 L480,60 L505,36 L530,44 L690,44 L715,16 L740,70 L765,44 L860,44;
+                M0,44 L160,44 L185,20 L210,68 L235,34 L255,44 L430,44 L455,14 L480,74 L505,30 L530,44 L690,44 L715,24 L740,62 L765,44 L860,44" />
+    </path>
+    <text x="430" y="76" text-anchor="middle" fill="#64748b" font-family="'JetBrains Mono','Cascadia Code',ui-monospace,monospace" font-size="10.5" letter-spacing="1.6">EXIT 0 · THANKS FOR STOPPING BY</text>
+  </g>
+  <rect x="1" y="1" width="858" height="86" rx="14" fill="none" stroke="rgba(34,211,238,0.25)" stroke-width="1" />
+</svg>
